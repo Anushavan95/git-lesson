@@ -1,3 +1,9 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
 h1 {
   color: rgb(166, 255, 0);
   text-align: center;
@@ -7,31 +13,46 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 2rem;
   padding: 1rem 2rem;
   background-color: #222;
+  border-bottom: 3px solid rgb(166, 255, 0);
 }
 
 header h1 {
   margin: 0;
+  text-align: left;
+  font-size: 1.5rem;
 }
 
-nav {
+header nav {
   display: flex;
-  gap: 1rem;
+  align-items: center;
+  gap: 0.5rem;
 }
 
-nav a {
+header nav a {
+  padding: 0.55rem 0.85rem;
   color: white;
+  font-weight: 600;
   text-decoration: none;
+  border-radius: 0.35rem;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
-nav a:hover {
-  text-decoration: underline;
-  footer {
-    margin-top: 2rem;
-    padding: 1rem;
-    text-align: center;
-    color: #555;
-    border-top: 1px solid #ddd;
-  }
+header nav a:hover,
+header nav a:focus-visible {
+  color: #222;
+  background-color: rgb(166, 255, 0);
+  outline: none;
+}
+
+footer {
+  margin-top: 2rem;
+  padding: 1rem;
+  text-align: center;
+  color: #555;
+  border-top: 1px solid #ddd;
 }
