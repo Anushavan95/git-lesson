@@ -1,27 +1,61 @@
 body {
   margin: 0;
-  font-family: "Segoe UI", Arial, sans-serif;
+  font-family: 'Segoe UI', Arial, sans-serif;
   color: #222;
   background: #f7f8f5;
 }
 
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
   padding: 1rem 2rem;
-  background:
-    linear-gradient(135deg, rgba(166, 255, 0, 0.1), transparent 55%),
-    #222;
+  background: linear-gradient(135deg, rgba(166, 255, 0, 0.1), transparent 55%), #222;
   border-bottom: 3px solid rgb(166, 255, 0);
   box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.18);
 }
 
 .brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: white;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  color: #191919;
+  background: rgb(166, 255, 0);
+  border-radius: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 800;
+  box-shadow: 0 0.25rem 0.75rem rgba(166, 255, 0, 0.2);
+}
+
+.brand-name {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+header nav {
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -96,7 +130,7 @@ body {
 }
 
 .site-header nav a.active::after {
-  content: "";
+  content: '';
   position: absolute;
   right: 0.85rem;
   bottom: 0.25rem;

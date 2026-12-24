@@ -7,13 +7,10 @@
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <header class="site-header">
+    <header>
       <a class="brand" href="#home" aria-label="Git Lesson home">
         <span class="brand-mark" aria-hidden="true">GL</span>
-        <span>
-          <span class="brand-name">Git Lesson</span>
-          <span class="brand-tagline">Learn. Commit. Grow.</span>
-        </span>
+        <span class="brand-name">Git Lesson</span>
       </a>
       <nav aria-label="Main navigation">
         <a class="active" href="#home" aria-current="page">Home</a>
@@ -21,6 +18,11 @@
         <a href="#contact">Contact</a>
         <a href="#Security">Security</a>
       </nav>
+      <form class="header-search" role="search">
+        <label class="sr-only" for="site-search">Search the lesson</label>
+        <input id="site-search" type="search" placeholder="Search lessons" />
+        <button type="submit">Search</button>
+      </form>
     </header>
     <main>
       <p>Welcome to the Git Lesson.</p>
