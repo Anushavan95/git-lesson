@@ -1,7 +1,8 @@
 body {
   margin: 0;
-  font-family: "Segoe UI", Arial, sans-serif;
+  font-family: 'Segoe UI', Arial, sans-serif;
   color: #222;
+  background: #f7f8f5;
 }
 
 .sr-only {
@@ -22,9 +23,7 @@ header {
   justify-content: space-between;
   gap: 2rem;
   padding: 1rem 2rem;
-  background:
-    linear-gradient(135deg, rgba(166, 255, 0, 0.08), transparent 45%),
-    #191919;
+  background: linear-gradient(135deg, rgba(166, 255, 0, 0.1), transparent 55%), #222;
   border-bottom: 3px solid rgb(166, 255, 0);
   box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.18);
 }
@@ -59,13 +58,55 @@ header {
 header nav {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.75rem;
+  color: white;
+  text-decoration: none;
 }
 
-header nav a {
+.brand-mark {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  flex: 0 0 auto;
+  color: #222;
+  background: rgb(166, 255, 0);
+  border-radius: 0.7rem;
+  font-size: 0.9rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  box-shadow: 0 0.25rem 0.75rem rgba(166, 255, 0, 0.22);
+}
+
+.brand-name,
+.brand-tagline {
+  display: block;
+}
+
+.brand-name {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.brand-tagline {
+  margin-top: 0.2rem;
+  color: #bdbdbd;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.site-header nav {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.site-header nav a {
   position: relative;
   padding: 0.65rem 0.85rem;
-  color: #d8d8d8;
+  color: #e5e5e5;
   font-weight: 600;
   text-decoration: none;
   border-radius: 0.35rem;
@@ -75,108 +116,44 @@ header nav a {
     transform 0.2s ease;
 }
 
-header nav a:hover,
-header nav a:focus-visible {
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
   color: #222;
   background-color: rgb(166, 255, 0);
   outline: none;
-  transform: translateY(-1px);
+  transform: translateY(-2px);
 }
 
-header nav a.active {
+.site-header nav a.active {
   color: rgb(166, 255, 0);
   background: rgba(166, 255, 0, 0.08);
 }
 
-header nav a.active::after {
-  content: "";
+.site-header nav a.active::after {
+  content: '';
   position: absolute;
   right: 0.85rem;
-  bottom: 0.3rem;
+  bottom: 0.25rem;
   left: 0.85rem;
   height: 2px;
   background: rgb(166, 255, 0);
   border-radius: 999px;
 }
 
-.header-search {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
+main {
+  min-height: 12rem;
+  padding: 2rem;
 }
 
-.header-search input {
-  width: 12rem;
-  min-width: 8rem;
-  padding: 0.65rem 0.8rem;
-  border: 1px solid #4a4a4a;
-  border-radius: 0.45rem;
-  background: #fff;
-  font: inherit;
-  outline: none;
+main p {
+  max-width: 60rem;
+  margin: 0 auto;
+  font-size: 1.05rem;
 }
 
-.header-search input:focus {
-  border-color: rgb(166, 255, 0);
-  box-shadow: 0 0 0 3px rgba(166, 255, 0, 0.18);
-}
-
-.header-search button {
-  padding: 0.65rem 0.85rem;
-  border: 0;
-  border-radius: 0.45rem;
-  color: #191919;
-  background: rgb(166, 255, 0);
-  font: inherit;
-  font-weight: 800;
-  cursor: pointer;
-}
-
-.header-search button:hover,
-.header-search button:focus-visible {
-  background: #cbff66;
-  outline: 2px solid white;
-  outline-offset: 2px;
-}
-
-@media (max-width: 780px) {
-  header {
-    flex-wrap: wrap;
-    gap: 0.75rem 1rem;
-    padding: 1rem;
-  }
-
-  header nav {
-    order: 3;
-    width: 100%;
-  }
-
-  header nav a {
-    flex: 1;
-    text-align: center;
-  }
-
-  .header-search {
-    margin-left: auto;
-  }
-
-  .header-search input {
-    width: 9rem;
-  }
-}
-
-@media (max-width: 520px) {
-  .brand-name {
-    display: none;
-  }
-
-  .header-search {
-    flex: 1;
-  }
-
-  .header-search input {
-    width: 100%;
-  }
+body > h1 {
+  text-align: center;
+  color: #222;
 }
 
 footer {
@@ -185,4 +162,47 @@ footer {
   text-align: center;
   color: #555;
   border-top: 1px solid #ddd;
+  background: white;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0.85rem 1rem;
+  }
+
+  .site-header nav {
+    order: 2;
+    width: 100%;
+  }
+
+  .site-header nav a {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .brand-tagline,
+  .site-header nav a {
+    font-size: 0.85rem;
+  }
+
+  .brand-mark {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .brand-name {
+    font-size: 1.1rem;
+  }
+
+  .site-header nav {
+    gap: 0.15rem;
+  }
+
+  .site-header nav a {
+    padding-inline: 0.35rem;
+  }
 }
