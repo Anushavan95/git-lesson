@@ -33,3 +33,70 @@ footer p {
   line-height: 1.6;
 }
 
+header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 32px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #222;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.brand-mark {
+  padding: 6px 8px;
+  color: #fff;
+  background: #2563eb;
+  border-radius: 6px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  flex: 1;
+}
+
+nav a {
+  color: #555;
+  text-decoration: none;
+}
+
+nav a.active {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.header-search {
+  display: flex;
+  gap: 8px;
+}
+
+.header-search input,
+.header-search button {
+  padding: 8px 10px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+.header-search button {
+  cursor: pointer;
+  color: #fff;
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
