@@ -100,3 +100,164 @@ nav a.active {
   overflow: hidden;
   clip: rect(0, 0, 0, 0);
 }
+
+main {
+  max-width: 960px;
+  width: calc(100% - 40px);
+  margin: 32px auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(31, 41, 55, 0.08);
+}
+
+main h1,
+main h2,
+main h3 {
+  margin-bottom: 16px;
+  color: #111827;
+  line-height: 1.2;
+}
+
+main p {
+  line-height: 1.7;
+  color: #444;
+  font-size: 16px;
+}
+
+main p + p {
+  margin-top: 16px;
+}
+
+main a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+main a:hover {
+  color: #1d4ed8;
+}
+
+main ul,
+main ol {
+  margin: 16px 0;
+  padding-left: 24px;
+  line-height: 1.7;
+}
+
+main code {
+  padding: 2px 6px;
+  background: #f3f4f6;
+  border-radius: 4px;
+  font-family: Consolas, monospace;
+}
+
+.main-intro {
+  padding: 12px 0 32px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.main-intro .eyebrow {
+  margin-bottom: 10px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.main-intro h1 {
+  margin-bottom: 12px;
+  font-size: clamp(30px, 5vw, 46px);
+}
+
+.main-intro > p:last-child {
+  max-width: 640px;
+  color: #6b7280;
+  font-size: 18px;
+}
+
+.lesson-section {
+  padding: 32px 0;
+}
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.lesson-card {
+  padding: 20px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.lesson-card .lesson-number {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lesson-card h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.lesson-card p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.quick-start {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px;
+  color: #f9fafb;
+  background: #1f2937;
+  border-radius: 8px;
+}
+
+.quick-start h2 {
+  margin-bottom: 8px;
+  color: #fff;
+  font-size: 20px;
+}
+
+.quick-start p {
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.quick-start pre {
+  flex-shrink: 0;
+  padding: 12px 16px;
+  color: #bfdbfe;
+  background: #111827;
+  border-radius: 6px;
+}
+
+.quick-start code {
+  padding: 0;
+  background: transparent;
+}
+
+@media (max-width: 680px) {
+  main {
+    padding: 24px;
+  }
+
+  .lesson-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-start {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
