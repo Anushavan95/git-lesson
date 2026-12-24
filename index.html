@@ -8,14 +8,19 @@
   </head>
   <body>
     <header>
-      <h1>Git Lesson</h1>
+      <a class="brand" href="#home" aria-label="Git Lesson home">
+        <span class="brand-mark" aria-hidden="true">GL</span>
+        <span class="brand-name">Git Lesson</span>
+      </a>
       <nav aria-label="Main navigation">
-        <a href="#home">Home</a>
+        <a class="active" href="#home" aria-current="page">Home</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
-      <form action="">
-        <input type="search" />
+      <form class="header-search" role="search">
+        <label class="sr-only" for="site-search">Search the lesson</label>
+        <input id="site-search" type="search" placeholder="Search lessons" />
+        <button type="submit">Search</button>
       </form>
     </header>
     <main>
