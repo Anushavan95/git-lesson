@@ -403,7 +403,6 @@ main {
   font-size: 16px;
 }
 
-<<<<<<< HEAD
 @media (max-width: 680px) {
   footer {
     padding-inline: 20px;
@@ -425,7 +424,6 @@ main {
 
   main {
     padding: 24px;
-=======
 body > h1 {
   max-width: 1080px;
   width: calc(100% - 40px);
@@ -465,7 +463,6 @@ footer p {
   nav a {
     flex: 1;
     text-align: center;
->>>>>>> 01b002a4ddcd6108e7b04644ad01845f51ff08ad
   }
 
   .lesson-grid {
